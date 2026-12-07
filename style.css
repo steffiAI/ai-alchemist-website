@@ -324,7 +324,10 @@ a.card.post h3 { margin-bottom: 8px; }
 .prices dt small { display: block; color: var(--muted); font-size: 0.86rem; margin-top: 2px; }
 .prices dd { margin: 0; color: var(--gold); font-family: "Lora", serif; font-size: 1.2rem; white-space: nowrap; text-align: right; }
 .prices dd small { color: var(--muted); font-family: var(--sans); font-size: 0.82rem; }
-.prices dl > div:last-child dd { white-space: normal; min-width: 9.5em; max-width: 9.5em; line-height: 1.35; }
+.prices dd.note { white-space: normal; min-width: 9.5em; max-width: 9.5em; line-height: 1.35; }
+.prices h4 { margin: 34px 0 0; font: 600 0.8rem/1.2 var(--sans); letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); }
+.prices h4 small { margin-left: 10px; letter-spacing: 0; text-transform: none; font-weight: 400; color: var(--muted); font-size: 0.86rem; }
+.prices h4 + dl { margin-top: 10px; }
 
 .cal { margin-bottom: 14px; max-width: 380px; }
 .cal-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
