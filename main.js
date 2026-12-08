@@ -355,10 +355,10 @@ if (zoom && box) {
 
 // The interests are sorted by who is asking.
 var order = {
-  "Company": ["Consulting", "Local AI and cybersecurity", "A custom tool", "A website", "Presentations", "Smart AI for researchers", "Coding with AI", "Copy and visuals", "LinkedIn connections", "Poster in Minutes", "Job applications with AI"],
-  "University or institute": ["Poster in Minutes", "Presentations", "Smart AI for researchers", "Coding with AI", "A website", "A custom tool", "Local AI and cybersecurity", "LinkedIn connections", "Job applications with AI", "Copy and visuals", "Consulting"],
-  "School": ["Job applications with AI", "LinkedIn connections", "Coding with AI", "Smart AI for researchers", "Poster in Minutes", "Presentations", "A website", "Copy and visuals", "A custom tool", "Local AI and cybersecurity", "Consulting"],
-  "Just me": ["Job applications with AI", "LinkedIn connections", "Copy and visuals", "Presentations", "A website", "Coding with AI", "Poster in Minutes", "Smart AI for researchers", "Local AI and cybersecurity", "A custom tool", "Consulting"]
+  "Company": ["Consulting", "Local AI and cybersecurity", "A custom tool", "A website", "Presentations", "Smart AI for researchers", "Coding with AI", "Copy and visuals", "LinkedIn connections", "Poster in Minutes", "Job applications with AI", "Know your rights with AI"],
+  "University or institute": ["Poster in Minutes", "Presentations", "Smart AI for researchers", "Coding with AI", "A website", "A custom tool", "Local AI and cybersecurity", "LinkedIn connections", "Job applications with AI", "Copy and visuals", "Know your rights with AI", "Consulting"],
+  "School": ["Job applications with AI", "Know your rights with AI", "LinkedIn connections", "Coding with AI", "Smart AI for researchers", "Poster in Minutes", "Presentations", "A website", "Copy and visuals", "A custom tool", "Local AI and cybersecurity", "Consulting"],
+  "Just me": ["Job applications with AI", "Know your rights with AI", "LinkedIn connections", "Copy and visuals", "Presentations", "A website", "Coding with AI", "Poster in Minutes", "Smart AI for researchers", "Local AI and cybersecurity", "A custom tool", "Consulting"]
 };
 function sortInterests() {
   var from = document.querySelector('.q[data-q="From"] button[aria-pressed="true"]');

@@ -358,3 +358,10 @@ a.card.post h3 { margin-bottom: 8px; }
 
 .prices .schools { margin-top: 10px; }
 .prices .schools strong { color: var(--gold); font-weight: 600; }
+
+/* stories */
+.story-fig { margin: 0; }
+.story-fig img { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--line); }
+.story-fig figcaption { color: var(--muted); font-size: 0.9rem; margin-top: 12px; }
+.story .card { margin-top: 28px; }
+.story .card p { margin: 10px 0 18px; }
