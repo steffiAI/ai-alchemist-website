@@ -474,12 +474,20 @@ document.querySelectorAll(".el-card").forEach(function (card) {
   card.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); run(); } });
 });
 
-// phone menu
+// highlight the section you are in
 (function () {
-  var btn = document.getElementById("menu-btn"), nav = document.getElementById("main-nav");
-  if (!btn || !nav) return;
-  function set(open) { nav.classList.toggle("open", open); btn.setAttribute("aria-expanded", open); btn.textContent = open ? "Close" : "Menu"; }
-  btn.addEventListener("click", function () { set(!nav.classList.contains("open")); });
-  nav.addEventListener("click", function (e) { if (e.target.closest("a")) set(false); });
-  document.addEventListener("click", function (e) { if (!e.target.closest(".top")) set(false); });
+  var nav = document.getElementById("main-nav");
+  if (!nav) return;
+  var links = [].slice.call(nav.querySelectorAll('a[href^="#"]'));
+  var items = links.map(function (a) { return { a: a, el: document.getElementById(a.getAttribute("href").slice(1)) }; }).filter(function (i) { return i.el; });
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var line = document.querySelector(".top").offsetHeight + 24, current = null;
+    items.forEach(function (i) { if (i.el.getBoundingClientRect().top <= line) current = i; });
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) current = items[items.length - 1];
+    items.forEach(function (i) { i.a.classList.toggle("active", i === current); });
+  }
+  window.addEventListener("scroll", function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+  update();
 })();
