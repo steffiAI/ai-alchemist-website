@@ -48,14 +48,17 @@ nav { display: flex; gap: 28px; }
 nav a { color: var(--text); text-decoration: none; font-size: 0.95rem; }
 nav a:hover { color: var(--gold); }
 section[id], #prices { scroll-margin-top: 84px; }
-.menu-btn { display: none; background: none; border: 1.5px solid var(--gold); color: var(--gold); border-radius: 999px; padding: 8px 18px; font: 600 0.9rem/1.2 var(--sans); cursor: pointer; }
+nav a.active { color: var(--gold); }
 @media (max-width: 760px) {
-  .menu-btn { display: block; }
-  .top nav { display: none; position: absolute; left: 0; right: 0; top: 100%; flex-direction: column; gap: 0; padding: 6px 24px 14px; background: #08090B; border-bottom: 1px solid var(--line); }
-  .top nav.open { display: flex; }
-  .top nav a { padding: 15px 0; font-size: 1.05rem; border-top: 1px solid var(--line); }
-  .top nav a:first-child { border-top: 0; }
-  .top nav a:last-child { color: var(--gold); font-weight: 600; }
+  nav a:not(.keep) { display: none; }
+  section[id], #prices { scroll-margin-top: 118px; }
+  .top .wrap:has(#main-nav) { flex-wrap: wrap; height: auto; }
+  .top .wrap:has(#main-nav) .brand { height: 56px; }
+  #main-nav { width: 100%; justify-content: space-between; gap: 0; border-top: 1px solid var(--line); }
+  #main-nav a { display: block; padding: 12px 0 10px; font-size: 0.95rem; font-weight: 500; border-bottom: 2px solid transparent; }
+  #main-nav a.wide { display: none; }
+  #main-nav a.active { border-bottom-color: var(--gold); }
+  #main-nav a.cta { color: var(--gold); font-weight: 600; }
 }
 
 /* hero */
