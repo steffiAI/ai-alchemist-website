@@ -365,3 +365,17 @@ a.card.post h3 { margin-bottom: 8px; }
 .story-fig figcaption { color: var(--muted); font-size: 0.9rem; margin-top: 12px; }
 .story .card { margin-top: 28px; }
 .story .card p { margin: 10px 0 18px; }
+
+/* websites */
+a.card.site { display: flex; flex-direction: column; padding: 0 0 24px; overflow: hidden; text-decoration: none; color: var(--text); transition: border-color 0.2s ease; }
+a.card.site:hover { border-color: var(--gold); color: var(--text); }
+a.card.site > :not(img) { margin-inline: 24px; }
+a.card.site img { width: 100%; aspect-ratio: 8 / 5; object-fit: cover; border-bottom: 1px solid var(--line); }
+a.card.site .tag { margin-top: 24px; }
+a.card.site .go { color: var(--gold); font-size: 0.95rem; margin-top: auto; padding-top: 16px; }
+.grid.site-info { grid-template-columns: 1fr 1fr; gap: 48px; margin-top: 56px; }
+.site-info .facts { margin: 18px 0 0; padding: 0; list-style: none; }
+.present { margin-top: 44px; padding: 20px 24px; border: 1px solid var(--gold); border-radius: 14px; color: var(--silver); font-size: 1.08rem; }
+.present strong { color: var(--gold); font-weight: 600; }
+@media (max-width: 760px) { .grid.site-info { grid-template-columns: 1fr; gap: 44px; } }
+@media (min-width: 761px) and (max-width: 1080px) { nav { gap: 18px; } #main-nav a.wide { display: none; } }
